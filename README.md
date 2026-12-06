@@ -20,7 +20,7 @@ go get github.com/ironcore-dev/controller-utils
 
 ## Licensing
 
-Copyright 2025 SAP SE or an SAP affiliate company and IronCore contributors. Please see our [LICENSE](LICENSE) for
+Copyright 2025 Contributors to the IronCore project. Please see our [LICENSE](LICENSE) for
 copyright and license information. Detailed information including third-party components and their licensing/copyright
 information is available [via the REUSE tool](https://api.reuse.software/info/github.com/ironcore-dev/controller-utils).
 
